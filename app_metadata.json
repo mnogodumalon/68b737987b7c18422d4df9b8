@@ -1,0 +1,724 @@
+{
+  "appgroup_id": "68b737987b7c18422d4df9b8",
+  "appgroup_name": "KIM - Kundeninteraktionsmanagement",
+  "apps": {
+    "kim___kunden_interaktionen": {
+      "app_id": "66c61f1170c62238e0e357e9",
+      "name": "KIM - Kunden-Interaktionen",
+      "controls": {
+        "anprechpartner": {
+          "identifier": "anprechpartner",
+          "label": "Ansprechpartner",
+          "type": "multipleapplookup",
+          "subtype": "select",
+          "fulltype": "multipleapplookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/66c61f0bcffe5858fd9f89d3"
+        },
+        "bild_1": {
+          "identifier": "bild_1",
+          "label": "Bild",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        },
+        "erinnerung_versendet": {
+          "identifier": "erinnerung_versendet",
+          "label": "Erinnerung versendet",
+          "type": "bool",
+          "subtype": null,
+          "fulltype": "bool"
+        },
+        "mitarbeiter": {
+          "identifier": "mitarbeiter",
+          "label": "Bearbeiter",
+          "type": "multipleapplookup",
+          "subtype": "select",
+          "fulltype": "multipleapplookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/66c61f11c29dd7c3bbe01f9a"
+        },
+        "zweck2": {
+          "identifier": "zweck2",
+          "label": "Zweck",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "status": {
+          "identifier": "status",
+          "label": "Status",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "in_planung": "geplant",
+            "aktuell": "aktuell",
+            "abgeschlossen_archiv": "abgeschlossen",
+            "archiv": "archiviert"
+          }
+        },
+        "kunde": {
+          "identifier": "kunde",
+          "label": "Kunde",
+          "type": "applookup",
+          "subtype": "choice",
+          "fulltype": "applookup/choice",
+          "lookup_app": "https://my.living-apps.de/rest/apps/66c61f0bdadd51caaf2607c1"
+        },
+        "ort": {
+          "identifier": "ort",
+          "label": "Ort",
+          "type": "geo",
+          "subtype": null,
+          "fulltype": "geo"
+        },
+        "wie_wo": {
+          "identifier": "wie_wo",
+          "label": "Wie / Wo?",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "per_telefon": "per Telefon",
+            "im_haus": "im Haus",
+            "vor_ort": "vor Ort",
+            "remote": "remote"
+          }
+        },
+        "zweck": {
+          "identifier": "zweck",
+          "label": "Zweck",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "text_1": {
+          "identifier": "text_1",
+          "label": "Notiz",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "datum": {
+          "identifier": "datum",
+          "label": "Datum",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute"
+        },
+        "erinnerung": {
+          "identifier": "erinnerung",
+          "label": "Erinnerung",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute"
+        }
+      }
+    },
+    "kim___ansprechpartner": {
+      "app_id": "66c61f0bcffe5858fd9f89d3",
+      "name": "KIM - Ansprechpartner",
+      "controls": {
+        "fon": {
+          "identifier": "fon",
+          "label": "Fon",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "e_mail": {
+          "identifier": "e_mail",
+          "label": "E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email"
+        },
+        "land": {
+          "identifier": "land",
+          "label": "Land",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "kundeid": {
+          "identifier": "kundeid",
+          "label": "KundeID",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "name": {
+          "identifier": "name",
+          "label": "Name",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "funktion": {
+          "identifier": "funktion",
+          "label": "Funktion",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "bereich": {
+          "identifier": "bereich",
+          "label": "Bereich",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "firma": {
+          "identifier": "firma",
+          "label": "Firma",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/66c61f0bdadd51caaf2607c1"
+        },
+        "anrede": {
+          "identifier": "anrede",
+          "label": "Anrede",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "vname": {
+          "identifier": "vname",
+          "label": "VName",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "mobil": {
+          "identifier": "mobil",
+          "label": "Mobil",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel"
+        },
+        "plz": {
+          "identifier": "plz",
+          "label": "PLZ",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "ansprgesperrt": {
+          "identifier": "ansprgesperrt",
+          "label": "AnsprGesperrt",
+          "type": "bool",
+          "subtype": null,
+          "fulltype": "bool"
+        },
+        "strasse": {
+          "identifier": "strasse",
+          "label": "Stra\u00dfe",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "ort": {
+          "identifier": "ort",
+          "label": "Ort",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "abteilung": {
+          "identifier": "abteilung",
+          "label": "Abteilung",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "bemerkung": {
+          "identifier": "bemerkung",
+          "label": "Bemerkung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "kim___howto": {
+      "app_id": "66c61f1284aae0233975768f",
+      "name": "KIM - Howto",
+      "controls": {
+        "beschriftung": {
+          "identifier": "beschriftung",
+          "label": "Beschriftung",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "text_farbe_dunkel": {
+          "identifier": "text_farbe_dunkel",
+          "label": "Text-Farbe dunkel",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "hintergrund_farbe_1_dunkel": {
+          "identifier": "hintergrund_farbe_1_dunkel",
+          "label": "Hintergrund-Farbe 1 dunkel",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "hintergrund_farbe_2_dunkel": {
+          "identifier": "hintergrund_farbe_2_dunkel",
+          "label": "Hintergrund-Farbe 2 dunkel",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "icon": {
+          "identifier": "icon",
+          "label": "Icon",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "parameter_ist_pflichtfeld": {
+          "identifier": "parameter_ist_pflichtfeld",
+          "label": "Parameter ist Pflichtfeld",
+          "type": "bool",
+          "subtype": null,
+          "fulltype": "bool"
+        },
+        "parameter_identifizierer": {
+          "identifier": "parameter_identifizierer",
+          "label": "Parameter-Identifizierer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "target": {
+          "identifier": "target",
+          "label": "Target",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "url": {
+          "identifier": "url",
+          "label": "URL",
+          "type": "string",
+          "subtype": "url",
+          "fulltype": "string/url"
+        },
+        "reihenfolge": {
+          "identifier": "reihenfolge",
+          "label": "Reihenfolge",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "zeile": {
+          "identifier": "zeile",
+          "label": "Zeile",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "breite": {
+          "identifier": "breite",
+          "label": "Breite",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "hoehe": {
+          "identifier": "hoehe",
+          "label": "H\u00f6he",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "hintergrund": {
+          "identifier": "hintergrund",
+          "label": "Hintergrund",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "einfache_farbe": "Einfache Farbe",
+            "linearer_farbverlauf": "Linearer Farbverlauf",
+            "kreisfoermiger_farbverlauf": "Kreisf\u00f6rmiger Farbverlauf",
+            "bild": "Bild"
+          }
+        },
+        "text_farbe": {
+          "identifier": "text_farbe",
+          "label": "Text-Farbe hell",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "hintergrund_farbe_2": {
+          "identifier": "hintergrund_farbe_2",
+          "label": "Hintergrund-Farbe 2 hell",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "hintergrund_bild": {
+          "identifier": "hintergrund_bild",
+          "label": "Hintergrund-Bild hell",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        },
+        "uebergeordnetes_panel": {
+          "identifier": "uebergeordnetes_panel",
+          "label": "\u00dcbergeordnetes Panel",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/66c61f1284aae0233975768f"
+        },
+        "hintergrund_bild_dunkel2": {
+          "identifier": "hintergrund_bild_dunkel2",
+          "label": "Hintergrund-Bild dunkel",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        },
+        "title": {
+          "identifier": "title",
+          "label": "Title",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "css_class": {
+          "identifier": "css_class",
+          "label": "CSS-Class",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "spalte": {
+          "identifier": "spalte",
+          "label": "Spalte",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "darstellung": {
+          "identifier": "darstellung",
+          "label": "Darstellung",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "titel": "Titel",
+            "karte": "Karte"
+          }
+        },
+        "hintergrund_farbe_1": {
+          "identifier": "hintergrund_farbe_1",
+          "label": "Hintergrund-Farbe 1 hell",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        }
+      }
+    },
+    "kim___firmen": {
+      "app_id": "66c61f0bdadd51caaf2607c1",
+      "name": "KIM - Firmen",
+      "controls": {
+        "bemerkung": {
+          "identifier": "bemerkung",
+          "label": "Bemerkung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "land": {
+          "identifier": "land",
+          "label": "Land",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "name": {
+          "identifier": "name",
+          "label": "Name1",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "strasse": {
+          "identifier": "strasse",
+          "label": "Stra\u00dfe",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "plz": {
+          "identifier": "plz",
+          "label": "PLZ",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "ort2": {
+          "identifier": "ort2",
+          "label": "Ort",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "fax": {
+          "identifier": "fax",
+          "label": "Fax",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "url": {
+          "identifier": "url",
+          "label": "URL",
+          "type": "string",
+          "subtype": "url",
+          "fulltype": "string/url"
+        },
+        "name22": {
+          "identifier": "name22",
+          "label": "Name2",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "fon": {
+          "identifier": "fon",
+          "label": "Fon",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "e_mail": {
+          "identifier": "e_mail",
+          "label": "E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email"
+        },
+        "kd_nr": {
+          "identifier": "kd_nr",
+          "label": "KD_Nr",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "interne_id": {
+          "identifier": "interne_id",
+          "label": "Interne ID",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        }
+      }
+    },
+    "kim___berichte": {
+      "app_id": "66c61f11bafbfc68302c038d",
+      "name": "KIM - Berichte",
+      "controls": {
+        "datum": {
+          "identifier": "datum",
+          "label": "Datum",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute"
+        },
+        "datei_bild_1": {
+          "identifier": "datei_bild_1",
+          "label": "Datei 1",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        },
+        "datei_bild_3": {
+          "identifier": "datei_bild_3",
+          "label": "Datei 3",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        },
+        "notiz": {
+          "identifier": "notiz",
+          "label": "Notiz",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "kd_interaktion": {
+          "identifier": "kd_interaktion",
+          "label": "Kunden-Interaktion",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/66c61f1170c62238e0e357e9"
+        },
+        "autor": {
+          "identifier": "autor",
+          "label": "Autor",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "datei_bild_2": {
+          "identifier": "datei_bild_2",
+          "label": "Datei 2",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        }
+      }
+    },
+    "kim___templates": {
+      "app_id": "66c61f119abb40d52aa0c522",
+      "name": "KIM - Templates",
+      "controls": {
+        "dummy": {
+          "identifier": "dummy",
+          "label": "Dummy",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        }
+      }
+    },
+    "kim___aufgaben": {
+      "app_id": "66c61f11abf171169303829f",
+      "name": "KIM - Aufgaben",
+      "controls": {
+        "erinnerung_versendet": {
+          "identifier": "erinnerung_versendet",
+          "label": "Erinnerung versendet",
+          "type": "bool",
+          "subtype": null,
+          "fulltype": "bool"
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "erledigt": {
+          "identifier": "erledigt",
+          "label": "Erledigt",
+          "type": "bool",
+          "subtype": null,
+          "fulltype": "bool"
+        },
+        "bearbeiter": {
+          "identifier": "bearbeiter",
+          "label": "Bearbeiter",
+          "type": "multipleapplookup",
+          "subtype": "select",
+          "fulltype": "multipleapplookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/66c61f11c29dd7c3bbe01f9a"
+        },
+        "kunden_interaktion": {
+          "identifier": "kunden_interaktion",
+          "label": "Kunden-Interaktion",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/66c61f1170c62238e0e357e9"
+        },
+        "datei_bild_22": {
+          "identifier": "datei_bild_22",
+          "label": "Datei 2",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        },
+        "datei_bild_32": {
+          "identifier": "datei_bild_32",
+          "label": "Datei 3",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        },
+        "faellig": {
+          "identifier": "faellig",
+          "label": "F\u00e4llig",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute"
+        },
+        "datei_bild_12": {
+          "identifier": "datei_bild_12",
+          "label": "Datei 1",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        }
+      }
+    },
+    "kim___mitarbeiter": {
+      "app_id": "66c61f11c29dd7c3bbe01f9a",
+      "name": "KIM - Mitarbeiter",
+      "controls": {
+        "e_mail": {
+          "identifier": "e_mail",
+          "label": "E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email"
+        },
+        "bereich": {
+          "identifier": "bereich",
+          "label": "Bereich",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "name": {
+          "identifier": "name",
+          "label": "Name",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "funktion": {
+          "identifier": "funktion",
+          "label": "Funktion",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "KIM - Kunden-Interaktionen",
+      "KIM - Ansprechpartner",
+      "KIM - Howto",
+      "KIM - Firmen",
+      "KIM - Berichte",
+      "KIM - Templates",
+      "KIM - Aufgaben",
+      "KIM - Mitarbeiter"
+    ]
+  }
+}
